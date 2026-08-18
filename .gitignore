@@ -1,0 +1,64 @@
+```
+# Build artifacts
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+build/
+dist/
+
+# Dependencies
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+.Python
+
+# Python specific
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.coverage
+coverage/
+
+# C++/CMake
+*.i
+*.s
+*.ii
+*.s
+*.mod
+*.smod
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+CMakeFiles/
+Testing/
+cmake-build-*/
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
+```
